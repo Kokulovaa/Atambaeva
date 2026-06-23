@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гаджеты</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .slider{
+      max-width:1000px;
+      margin:30px auto;
+      position:relative;
+      overflow:hidden;
+      border-radius:15px;
+      background:#fff;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+    .slide{
+      display:none;
+    }
+    .slide img{
+      width:100%;
+      height:420px;
+      object-fit:cover;
+    }
+    .slide-content{
+      padding:20px;
+    }
+    .title{
+      font-size:22px;
+      font-weight:bold;
+    }
+    .price{
+      color:#16a34a;
+      font-size:20px;
+      font-weight:bold;
+      margin:10px 0;
+    }
+    .btn{
+      display:inline-block;
+      margin-top:10px;
+      background:#2563eb;
+      color:#fff;
+      padding:10px 15px;
+      border-radius:8px;
+      text-decoration:none;
+    }
+    .prev, .next{
+      position:absolute;
+      top:50%;
+      transform:translateY(-50%);
+      background:#2563eb;
+      color:#fff;
+      border:none;
+      padding:10px 14px;
+      cursor:pointer;
+      border-radius:8px;
+    }
+    .prev{ left:10px; }
+    .next{ right:10px; }
+    .catalog{
+      max-width:1000px;
+      margin:50px auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+    .card{
+      background:#fff;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 3px 12px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+    .card:hover{
+      transform:translateY(-5px);
+    }
+    .card img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+    }
+    .card-content{
+      padding:15px;
+    }
+    .card h3{
+      font-size:16px;
+    }
+    .card .price{
+      font-size:15px;
+      color:#16a34a;
+    }
+    .btn-small{
+      display:inline-block;
+      margin-top:8px;
+      background:#2563eb;
+      color:#fff;
+      padding:6px 10px;
+      border-radius:6px;
+      text-decoration:none;
+      font-size:13px;
+    }
+  </style>
+</head>
+<body>
+<header class="page-header">
+  <h1>Гаджеты</h1>
+  <p>Каталог техники и популярных устройств</p>
+  <a href="index.html" class="back-btn">← На главную</a>
+</header>
+<div class="slider">
+  <div class="slide">
+    <img src="https://assets.prophotos.ru/data/articles/0002/5014/225219/original.jpg">
+    <div class="slide-content">
+      <div class="title">Xiaomi 17T</div>
+      <div class="price">от 18 900 сом</div>
+      <p>Мощный смартфон с AI-камерой и быстрым процессором.</p>
+      <a href="#" class="btn">Подробнее</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRblw0JDWmoyXzKGaP85GZ9r-RdxNiH66nmP5XB5SostTNB0q3V41FBK23k&s=10">
+    <div class="slide-content">
+      <div class="title">Ноутбук ASUS</div>
+      <div class="price">от 42 900 сом</div>
+      <p>Универсальный ноутбук для работы и учёбы.</p>
+      <a href="#" class="btn">Подробнее</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkaNbSOKZxHTpRVpqNd3C-Klonwqwb0tXf08Vk7lg8zSDGvZqLHm8pLmHd&s=10">
+    <div class="slide-content">
+      <div class="title">Умные часы</div>
+      <div class="price">от 25 900 сом</div>
+      <p>Контроль здоровья, уведомления и фитнес-функции.</p>
+      <a href="#" class="btn">Подробнее</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="https://gamestore.kg/wp-content/uploads/oculus-quest-2-2.jpg">
+    <div class="slide-content">
+      <div class="title">VR-очки</div>
+      <div class="price">от 39 900 сом</div>
+      <p>Полное погружение в виртуальную реальность.</p>
+      <a href="#" class="btn">Подробнее</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="https://mi-shop.kg/wp-content/uploads/2020/11/ava_xiaomi_redmi_airdots_1-800x800-1.jpg">
+    <div class="slide-content">
+      <div class="title">Беспроводные наушники</div>
+      <div class="price">от 3 500 сом</div>
+      <p>Чистый звук и активное шумоподавление.</p>
+      <a href="#" class="btn">Подробнее</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="https://idrone.ru/images/companies/1/images/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D0%B8/chto-takoe-kvadrokopter-1.jpg?1567765418846">
+    <div class="slide-content">
+      <div class="title">Дрон</div>
+      <div class="price">от 55 000 сом</div>
+      <p>Профессиональная съёмка с воздуха.</p>
+      <a href="#" class="btn">Подробнее</a>
+    </div>
+  </div>
+  <button class="prev" onclick="changeSlide(-1)">‹</button>
+  <button class="next" onclick="changeSlide(1)">›</button>
+</div>
+<div class="catalog">
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHD8tincXl-8xB1_GHsvKbIE_VeMsnjvgizYOWUTO4BLzRGVHa8LRNt5U&s=10">
+    <div class="card-content">
+      <h3>Смартфон</h3>
+      <div class="price">18 900 сом</div>
+      <a class="btn-small" href="#">Купить</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://asustek.by/wp-content/uploads/2019/02/ASUS-Laptop-X540YA.jpg">
+    <div class="card-content">
+      <h3>Ноутбук</h3>
+      <div class="price">42 900 сом</div>
+      <a class="btn-small" href="#">Купить</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnhkJFPZClEEEJGEvGikBM6z_FtyXj_n9vL34Q_Awl7vjZQcTiFCF1GGmh&s=10">
+    <div class="card-content">
+      <h3>Умные часы</h3>
+      <div class="price">25 900 сом</div>
+      <a class="btn-small" href="#">Купить</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://afm.kg/d/p9_plus.jpg">
+    <div class="card-content">
+      <h3>Наушники</h3>
+      <div class="price">3 500 сом</div>
+      <a class="btn-small #" href="#">Купить</a>
+    </div>
+  </div>
+</div>
+<script>
+  let index = 0;
+  const slides = document.querySelectorAll(".slide");
+  function showSlide(i){
+    slides.forEach(s => s.style.display = "none");
+    slides[i].style.display = "block";
+  }
+  function changeSlide(step){
+    index += step;
+    if(index >= slides.length) index = 0;
+    if(index < 0) index = slides.length - 1;
+    showSlide(index);
+  }
+  showSlide(index);
+</script>
+</body>
+</html>
